@@ -2,4 +2,4 @@ Welcome to the structlan wiki!
 
 Things using structlan :>
 * [https://github.com/PuppyPi/usb-descriptors-project]
-(that's it for now; that's what I made this for XD )
+(that's it for now; that's what I made structlan for XD )
